@@ -7,8 +7,13 @@ This repository is designed to store the main files that manage the hardware con
 
 ## Dependencies
 
+- python3
+- wiringPi
+- motorKit
+- MCP23017 module
+- C++11
+- pybind11
+
 ## Setup
 
-## Layout
-
-## Misc.
+<wip>
