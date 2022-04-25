@@ -18,4 +18,4 @@ This repository is designed to store the main files that manage the hardware con
 
 1) Prepare a fresh installation of the Raspberry Pi OS and flash it to the desired SD card to occupy the Pi. Instructions to [flash the Raspberry Pi](https://www.raspberrypi.com/documentation/computers/getting-started.html) should be followed first before moving on.
 
-2)
+2) 
